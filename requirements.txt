@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+scikit-learn
+sentence-transformers
+openai
+python-dotenv
+matplotlib
+networkx
+Pillow
+plotly
+requests
+scipy
+transformers
+torch
+torchvision
