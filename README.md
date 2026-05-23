@@ -2,6 +2,8 @@
 
 An AI-powered art history exploration platform that combines Retrieval-Augmented Generation (RAG), semantic similarity search, graph analytics, and multimodal image embeddings to uncover hidden artistic relationships across artists, movements, styles, and visual themes.
 
+Link to Live App on Streamlit: https://provenance-ai.streamlit.app/
+
 ---
 
 ## Overview
